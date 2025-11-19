@@ -1,0 +1,120 @@
+:root{
+  --primary-color: #ece142;
+
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.items {
+    background-color: var(--primary-color);
+    color: #fff;
+    font-size: 2rem;
+    padding: 2em;
+    text-align: center;
+
+/* 
+    width: 100px;
+    height: 100px; */
+}
+/* .grid-container {
+  display: grid; 
+  grid-template-columns: 1fr 2fr 1fr; 
+  grid-template-rows: 100px auto 100px; 
+  gap: 20px; 
+  height: 100vh; 
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.item {
+  background-color: #ddd;
+  padding: 20px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.header {
+  grid-column: 1 / 4; 
+  background-color: #333;
+  color: white;
+}
+
+.sidebar {
+  grid-row: 2 / 3; 
+  grid-column: 1 / 2; 
+  background-color: lightcoral;
+}
+
+.main-content {
+  grid-row: 2 / 3;
+  grid-column: 2 / 3;
+  background-color: lightblue;
+}
+
+.ads {
+  grid-row: 2 / 3;
+  grid-column: 3 / 4;
+  background-color: lightgoldenrodyellow;
+}
+
+.footer {
+  grid-column: 1 / 4;
+  background-color: #333;
+  color: white;
+} */
+
+
+
+
+/* .grid-container {
+    display: grid;
+    grid-template-columns: 200px 200px 200px;        
+    grid-auto-rows: 200px 200px 200px;
+    gap: 1em;
+} */
+
+   /* grid-template-columns: 200px 200px 500px; */
+
+
+   
+/* 
+fraction behave relative to the grid container */
+
+
+/* fraction behave similar as flex-grow & flex-shrink */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 1em;
+    
+
+}
+
+  /* grid-template-columns: 1fr 1fr 2fr; */
+
+/* 
+.grid-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: 100vh;
+    gap: 1em;
+} */
+
+/* .grid-container {
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    grid-template-rows: 300px 300px 300px;
+    gap: 2em;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    align-content: center;
+} */
