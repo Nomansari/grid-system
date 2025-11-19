@@ -1,0 +1,1 @@
+The display: grid CSS property is used to define an element as a grid container, enabling the CSS Grid Layout module for its direct children, which become grid items. This property facilitates the creation of two-dimensional layouts composed of rows and columns, offering precise control over element placement and sizing within the grid structure.
